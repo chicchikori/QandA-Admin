@@ -1,0 +1,318 @@
+@import url("https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@300;400;500;700;900&display=swap");
+
+html {
+  touch-action: cross-slide-y;
+}
+
+img {
+  user-select: none;
+}
+
+body {
+  --white: #f2f2f2;
+  --white-sub: #c2c2c2;
+  --white-gray: #e6e6e6;
+  --to-white: brightness(0) saturate(100%) invert(99%) sepia(2%) saturate(452%)
+    hue-rotate(232deg) brightness(115%) contrast(83%);
+  --black: #1a1a1a;
+  --black-sub: #444444;
+  --dark-gray: #333333;
+  --to-black: brightness(0) saturate(100%) invert(12%) sepia(0%) saturate(0%)
+    hue-rotate(186deg) brightness(96%) contrast(93%);
+  --green: #008300;
+  --light-green: #00ff0018;
+}
+
+body {
+  --main-color: var(--white);
+  --sub-color: var(--white-sub);
+  --main-invert-color: var(--black-sub);
+  --icon-convertor: var(--to-black);
+  --red: #ff4213;
+  --vote-color: var(--white-gray);
+}
+
+body.dark {
+  --main-color: var(--black);
+  --sub-color: var(--black-sub);
+  --main-invert-color: var(--white-sub);
+  --icon-convertor: var(--to-white);
+  --red: #f37474;
+  --vote-color: var(--dark-gray);
+}
+
+.scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+body {
+  margin: 0;
+  font-family: "Zen Maru Gothic";
+  font-weight: 400;
+  background-color: var(--main-color);
+}
+
+.title {
+  display: grid;
+  border-bottom: 1px solid var(--sub-color);
+  align-items: center;
+}
+
+h1 {
+  text-align: center;
+  margin: 0;
+  color: var(--main-invert-color);
+}
+
+.main {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0 auto;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  border-radius: 16px;
+  border: 1px solid var(--sub-color);
+  overflow: hidden;
+}
+
+.input {
+  display: flex;
+  flex-direction: row;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding-left: 8px;
+  gap: 8px;
+}
+
+.input > text {
+  font-weight: 500;
+  color: var(--main-invert-color);
+}
+
+.input > textarea {
+  resize: none;
+  width: 100%;
+  outline: none;
+  border: none;
+  background-color: transparent;
+  color: var(--main-invert-color);
+  padding: 0;
+  overflow: hidden;
+}
+.submit {
+  display: flex;
+  justify-content: flex-end;
+}
+.submit > button {
+  margin-right: 0;
+  outline: none;
+  border: none;
+  background-color: var(--green);
+  cursor: pointer;
+}
+.submit > button > text {
+  font-family: "Zen Maru Gothic";
+  color: var(--white);
+  font-weight: 500;
+}
+.listControl {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.order {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+}
+.order > text {
+  display: block;
+  text-align: center;
+  border: 1px solid var(--sub-color);
+  color: var(--main-invert-color);
+  font-weight: 500;
+  user-select: none;
+}
+.order > text.select {
+  border: 0px;
+  color: var(--white);
+  background-color: var(--green);
+  cursor: default;
+}
+.count {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  color: var(--main-invert-color);
+  align-items: center;
+}
+.count > img {
+  filter: var(--icon-convertor);
+  user-select: none;
+}
+.listView {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.qabox {
+  display: grid;
+  padding: 8px;
+  border-radius: 16px;
+  border: 1px solid var(--sub-color);
+}
+
+.menu {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.menuList {
+  background-color: var(--vote-color);
+  cursor: pointer;
+  user-select: none;
+}
+.menuList > img {
+  width: 100%;
+  height: 100%;
+  filter: var(--icon-convertor);
+}
+
+.vote {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  color: var(--main-invert-color);
+  justify-content: flex-end;
+}
+.voteicon {
+  background-color: var(--vote-color);
+  user-select: none;
+}
+.voteicon.checked {
+  background-color: var(--light-green);
+  border: 1px solid var(--green);
+}
+.voteicon > img {
+  filter: var(--icon-convertor);
+}
+.separator {
+  border-top: 1px solid var(--sub-color);
+}
+.content {
+  display: flex;
+  flex-direction: row;
+  gap: 8px;
+  color: var(--main-invert-color);
+  padding: 4px 0;
+  max-width: calc(min(100vw, 600px) - 32px);
+}
+.content > text:first-child {
+  font-weight: 500;
+  word-break: normal;
+}
+
+.content > text:last-child {
+  display: block;
+  margin: 0;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+}
+
+#editor {
+  display: block;
+  margin: 0;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+  resize: none;
+  width: 100%;
+  outline: none;
+  border: none;
+  padding: 0;
+  background-color: transparent;
+  color: var(--main-invert-color);
+  font-family: "Zen Maru Gothic";
+  overflow: hidden;
+}
+.editBtn {
+  background-color: var(--vote-color);
+  user-select: none;
+}
+.editBtn > img {
+  filter: var(--icon-convertor);
+}
+
+.answer {
+  color: var(--red);
+}
+.time {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  color: var(--main-invert-color);
+}
+
+.menuDiv {
+  position: absolute;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  z-index: 1;
+  background-color: var(--main-color);
+  border: 1px solid var(--sub-color);
+}
+.menuList {
+  cursor: default;
+  background-color: transparent;
+}
+
+.menuList {
+  cursor: pointer;
+  background-color: var(--sub-color);
+}
+
+.menuItem {
+  text-align: center;
+  cursor: default;
+  color: var(--sub-color);
+}
+
+.editable .menuItem {
+  color: var(--main-invert-color);
+  cursor: pointer;
+}
+
+.editable .menuItem:hover {
+  background-color: var(--green);
+  color: var(--white);
+}
+
+.editor {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  margin: 0 auto;
+  width: min(600px, 100vw);
+  height: 50%;
+  background-color: aqua;
+}
+
+.status {
+  margin: auto;
+  margin-left: 8px;
+  font-family: "Zen Maru Gothic";
+
+  color: var(--main-invert-color);
+}

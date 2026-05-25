@@ -1,0 +1,150 @@
+body {
+  font-size: 28px;
+}
+
+.title {
+  grid-template-columns: 82px 1fr 82px;
+}
+
+.darkmode {
+  width: 50px;
+  height: 50px;
+  padding: 8px;
+  margin-left: 16px;
+}
+
+.darkmode > img {
+  width: 50px;
+  height: 50px;
+}
+
+h1 {
+  font-size: 50px;
+}
+
+.main {
+  padding: 32px;
+  max-width: 800px;
+}
+
+.form {
+  padding: 40px;
+  height: 40px;
+  transition: height 0.3s;
+}
+
+.form.extend {
+  height: 144px;
+}
+
+.input > text {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.input > textarea {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.submit {
+  margin-top: 40px;
+}
+
+.submit > button {
+  padding: 12px 30px;
+  border-radius: 36px;
+}
+.submit > button > text {
+  line-height: 40px;
+  font-size: 32px;
+}
+
+.order > text {
+  padding: 12px 20px;
+  line-height: 40px;
+  font-size: 28px;
+
+  border-radius: 40px;
+}
+
+.count > text {
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.count > img {
+  width: 30px;
+  height: 30px;
+}
+
+.qabox {
+  grid-template-rows: 62px auto 36px 36px auto 28px;
+}
+
+.menuList {
+  width: 30px;
+  height: 30px;
+
+  padding: 16px;
+  border-radius: 32px;
+}
+.vote {
+  gap: 16px;
+  font-size: 24px;
+  line-height: 30px;
+}
+
+.voteicon {
+  width: 30px;
+  height: 30px;
+
+  padding: 16px;
+  border-radius: 32px;
+}
+
+.voteicon > img {
+  width: 30px;
+  height: 30px;
+}
+
+.content {
+  margin-left: 32px;
+  margin-right: 16px;
+  font-size: 32px;
+  line-height: 40px;
+}
+#editor {
+  font-size: 32px;
+  line-height: 40px;
+}
+
+.editBtn {
+  width: 30px;
+  height: 30px;
+
+  padding: 16px;
+  border-radius: 32px;
+  cursor: pointer;
+}
+
+.editBtn > img {
+  width: 30px;
+  height: 30px;
+}
+
+.time {
+  font-size: 20px;
+}
+.status {
+  font-size: 20px;
+}
+.menuDiv {
+  padding: 8px;
+  border-radius: 8px;
+}
+.menuItem {
+  font-size: 26px;
+  border-radius: 8px;
+  padding: 4px 32px;
+}
